@@ -1,0 +1,25 @@
+transaction_id,booking_date,amount,category,merchant,description,account_id,country,currency
+tx_001,2026-01-25,32000,Income,Employer AB,Salary,acc_001,SE,SEK
+tx_002,2026-01-26,-9500,Housing,Stockholm Homes,Rent,acc_001,SE,SEK
+tx_003,2026-01-28,-499,Subscriptions,Spotify,Music subscription,acc_001,SE,SEK
+tx_004,2026-01-29,-159,Subscriptions,Netflix,Streaming subscription,acc_001,SE,SEK
+tx_005,2026-01-30,-1200,Groceries,ICA Maxi,Weekly groceries,acc_001,SE,SEK
+tx_006,2026-02-03,-850,Dining,Basta,Restaurant dinner,acc_001,SE,SEK
+tx_007,2026-02-05,-2400,Shopping,Zalando,Clothing,acc_001,SE,SEK
+tx_008,2026-02-10,-499,Subscriptions,Spotify,Music subscription,acc_001,SE,SEK
+tx_009,2026-02-12,-159,Subscriptions,Netflix,Streaming subscription,acc_001,SE,SEK
+tx_010,2026-02-15,-1180,Groceries,ICA Maxi,Weekly groceries,acc_001,SE,SEK
+tx_011,2026-02-25,32000,Income,Employer AB,Salary,acc_001,SE,SEK
+tx_012,2026-02-27,-9500,Housing,Stockholm Homes,Rent,acc_001,SE,SEK
+tx_013,2026-03-01,-620,Transport,SL,Monthly travel card,acc_001,SE,SEK
+tx_014,2026-03-03,-499,Subscriptions,Spotify,Music subscription,acc_001,SE,SEK
+tx_015,2026-03-04,-159,Subscriptions,Netflix,Streaming subscription,acc_001,SE,SEK
+tx_016,2026-03-06,-1350,Groceries,ICA Maxi,Weekly groceries,acc_001,SE,SEK
+tx_017,2026-03-08,-4300,Travel,SAS,Flight booking,acc_001,SE,SEK
+tx_018,2026-03-09,-1800,Dining,Sturehof,Client dinner,acc_001,SE,SEK
+tx_019,2026-03-11,-5100,Shopping,Apple Store,Electronics purchase,acc_001,SE,SEK
+tx_020,2026-03-14,-1600,Entertainment,Ticketmaster,Concert tickets,acc_001,SE,SEK
+tx_021,2026-03-18,-499,Subscriptions,Spotify,Music subscription,acc_001,SE,SEK
+tx_022,2026-03-20,-159,Subscriptions,Netflix,Streaming subscription,acc_001,SE,SEK
+tx_023,2026-03-25,32000,Income,Employer AB,Salary,acc_001,SE,SEK
+tx_024,2026-03-27,-9500,Housing,Stockholm Homes,Rent,acc_001,SE,SEK
